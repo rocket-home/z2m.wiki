@@ -49,7 +49,7 @@ cd /srv/z2m
 #notifications false
 ```
 и заменить значения напротив remote_username и remote_password на полученные в разделе  
-☰/Профиль/Параметры для подключения к серверу MQTT сайта https://rocket-home.ru/
+☰/Профиль/Параметры для подключения к серверу MQTT в личном кабинете сайта [rocket-home.ru](https://rocket-home.ru/)
 ### Запуск контейнеров:
 ```
 docker-compose up -d
