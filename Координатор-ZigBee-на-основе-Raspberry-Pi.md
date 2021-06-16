@@ -1,4 +1,4 @@
-### Установка Raspbian:
+### Установка Raspbian
 Прошиваем флеш-карту с помощью [Raspberry Pi Imager](https://www.raspberrypi.org/software/)
 В Imager выбираем Raspbian Stretch Lite (или Raspbian Stretch with desktop, если планируется подключать экран)  
 Далее необходимо создать пустой файл с названием ssh в директории /boot флеш-карты (для автозапуска sshd)  
@@ -16,7 +16,7 @@ network={
 ```
 не забудьте заменить ssid_name и password на свои.
 
-### Загрузка и установка необходимого ПО:  
+### Загрузка и установка необходимого ПО
 Вставляем флеш-карту в Raspberry Pi подключаем питание и дожидаемся загрузки, далее используя интерфейс WiFi роутера (или с помощью команды nmap  -sn 192.168.0.0/24) узнаем выделенный IP адрес.  
 Подключаемся к терминалу используя имя `pi` и пароль `raspberry`: `ssh pi@IP_ADDRESS`.  
 Пользователи Windows могут использовать [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)  
@@ -32,7 +32,7 @@ sudo apt-get install python-pip
 sudo pip install docker-compose
 ```
 
-### Клонирование проекта:  
+### Клонирование проекта
 ```
 sudo git clone https://github.com/rocket-home/z2m-docker /srv/z2m
 cd /srv/z2m
