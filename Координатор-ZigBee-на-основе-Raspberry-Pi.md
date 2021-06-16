@@ -17,7 +17,8 @@ network={
 
 ### Загрузка и установка необходимого ПО:  
 Вставляем флеш-карту в Raspberry Pi подключаем питание и дожидаемся загрузки, далее используя интерфейс WiFi роутера (или с помощью команды nmap  -sn 192.168.0.0/24) узнаем выделенный IP адрес.  
-Подключаемся к терминалу используя имя `pi` и пароль `raspberry`: `ssh pi@IP_ADDRESS`. Пользователи Windows могут использовать [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)  
+Подключаемся к терминалу используя имя `pi` и пароль `raspberry`: `ssh pi@IP_ADDRESS`.  
+Пользователи Windows могут использовать [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)  
 Устанавливаем git, docker и docker-compose:
 ```
 sudo apt-get update && sudo apt-get install git
