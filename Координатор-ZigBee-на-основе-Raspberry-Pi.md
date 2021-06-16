@@ -39,8 +39,6 @@ cd /srv/z2m
 ```
 ### Настройки подключения MQTT
 Открыть файл ./mosquitto/conf.d/bridge.conf в редакторе раскомментировать следующие строки  
-и заменить remote_username и remote_password на полученные в разделе  
-☰/Профиль/Параметры для подключения к серверу MQTT сайта https://rocket-home.ru/
 ```
 #connection rocket
 #address mq.rocket-home.ru
@@ -50,6 +48,8 @@ cd /srv/z2m
 #remote_password XXXXXXXXXX
 #notifications false
 ```
+и заменить значения напротив remote_username и remote_password на полученные в разделе  
+☰/Профиль/Параметры для подключения к серверу MQTT сайта https://rocket-home.ru/
 ### Запуск контейнеров:
 ```
 docker-compose up -d
