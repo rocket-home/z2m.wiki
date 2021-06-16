@@ -1,5 +1,5 @@
 ### Установка Raspbian:
-Прошить flash карту проще всего с помощью [Raspberry Pi Imager](https://www.raspberrypi.org/software/)
+Прошить flash карту с помощью [Raspberry Pi Imager](https://www.raspberrypi.org/software/)
 В Imager выбираем Raspbian Stretch Lite (или Raspbian Stretch with desktop, если планируется подключать экран)  
 Далее необходимо создать пустой файл с названием ssh в директории /boot флеш-карты (для автозапуска sshd)  
 Если для подключения к сети будет использоваться WiFi необходимо настроить подключение с использованием атрибутов авторизации домашнего роутера. Для этого необходимо добавить в директорию /boot флеш-карты файл с именем wpa_supplicant.conf содержащий настройки для подключения к сети:
@@ -36,6 +36,19 @@ sudo pip install docker-compose
 ```
 sudo git clone https://github.com/rocket-home/z2m-docker /srv/z2m
 cd /srv/z2m
+```
+### Настройки подключения MQTT
+Открыть файл ./mosquitto/conf.d/bridge.conf в редакторе раскомментировать следующие строки  
+и заменить remote_username и remote_password на полученные в разделе  
+☰/Профиль/Параметры для подключения к серверу MQTT сайта https://rocket-home.ru/
+```
+#connection rocket
+#address mq.rocket-home.ru
+#topic # both 2
+#remote_clientid broker000100101id
+#remote_username XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+#remote_password XXXXXXXXXX
+#notifications false
 ```
 ### Запуск контейнеров:
 ```
