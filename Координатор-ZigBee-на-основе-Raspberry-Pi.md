@@ -1,5 +1,5 @@
 ### Установка Raspbian:
-Прошить flash карту с помощью [Raspberry Pi Imager](https://www.raspberrypi.org/software/)
+Прошиваем флеш-карту с помощью [Raspberry Pi Imager](https://www.raspberrypi.org/software/)
 В Imager выбираем Raspbian Stretch Lite (или Raspbian Stretch with desktop, если планируется подключать экран)  
 Далее необходимо создать пустой файл с названием ssh в директории /boot флеш-карты (для автозапуска sshd)  
 Если для подключения к сети будет использоваться WiFi необходимо настроить подключение с использованием атрибутов авторизации домашнего роутера. Для этого необходимо добавить в директорию /boot флеш-карты файл с именем wpa_supplicant.conf содержащий настройки для подключения к сети:
